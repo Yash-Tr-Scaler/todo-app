@@ -1,0 +1,11 @@
+<h1><%= @todo_list.title %></h1>
+<p><%= @todo_list.description %></p>
+
+<h3>Tasks</h3>
+<ul>
+  <%= render @todo_list.todo_items %>
+</ul>
+
+<%= render "todo_items/form" %>
+<%= link_to "Back", todo_lists_path %>
+
